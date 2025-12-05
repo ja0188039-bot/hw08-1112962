@@ -1,0 +1,53 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f4ff;
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  text-align: center;
+  padding: 1rem;
+  background: #4f67ff;
+  color: white;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.game-panel {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 80px);
+  grid-gap: 10px;
+  margin: 10px 0;
+}
+
+.cell {
+  width: 80px;
+  height: 80px;
+  font-size: 2rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.cell.x { color: blue; }
+.cell.o { color: red; }
+
+.controls button {
+  margin-right: 8px;
+  padding: 6px 10px;
+}
+
+.side-panel {
+  margin-left: 30px;
+}
